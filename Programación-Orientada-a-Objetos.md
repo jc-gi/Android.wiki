@@ -46,7 +46,18 @@ La declaración de métodos es de la siguiente manera:
       }
 
 
-**public:** es el modo de acceso
-**int:** es el tipo que va a regresar el método, o en el caso de void que no regrese
-**suma:** es el nombre del método 
-**int a, int b:** son los argumentos que recibe
+**public:** es el modo de acceso.
+
+**int:** es el tipo que va a regresar el método, o en el caso de void que no regrese.
+
+**suma:** es el nombre del método.
+
+**int a, int b:** son los argumentos que recibe.
+
+Ya que tenemos una clase objeto su declaración es bastante sencilla.
+
+     public static void main(String[] args) {
+		**Ropa** prenda = new Playera(1,299.0, "Grande", "Azul");		
+	}
+
+Se inicializa como tipo de variable la clase de la cual se quiere hacer un objeto seguido del nombre del objeto. Esto se iguala a new NombredeClase y entre paréntesis los argumentos que recibe el constructor de la clase.
