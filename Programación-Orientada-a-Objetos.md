@@ -57,7 +57,7 @@ La declaración de métodos es de la siguiente manera:
 Ya que tenemos una clase objeto su declaración es bastante sencilla.
 
      public static void main(String[] args) {
-		**Ropa** prenda = new Playera(1,299.0, "Grande", "Azul");		
+		Ropa prenda = new Playera(1,299.0, "Grande", "Azul");		
 	}
 
 Se inicializa como tipo de variable la clase de la cual se quiere hacer un objeto seguido del nombre del objeto. Esto se iguala a new NombredeClase y entre paréntesis los argumentos que recibe el constructor de la clase.
