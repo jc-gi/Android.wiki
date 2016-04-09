@@ -46,7 +46,7 @@ La declaración de métodos es de la siguiente manera:
       }
 
 
-**public:** es el modo de acceso.
+**public:** es el modificador de acceso.
 
 **int:** es el tipo que va a regresar el método, o en el caso de void que no regrese.
 
@@ -60,4 +60,4 @@ Ya que tenemos una clase objeto su declaración es bastante sencilla.
 		Ropa prenda = new Playera(1,299.0, "Grande", "Azul");		
 	}
 
-Se inicializa como tipo de variable la clase de la cual se quiere hacer un objeto seguido del nombre del objeto. Esto se iguala a new NombredeClase y entre paréntesis los argumentos que recibe el constructor de la clase.
+Se inicializa como tipo de variable la clase de la cual se quiere hacer un objeto seguido del nombre del objeto. Esto se iguala a new NombredeClase y entre paréntesis los argumentos que recibe el constructor de la clase para crear una instancia de esa clase.
