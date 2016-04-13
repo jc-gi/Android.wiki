@@ -515,19 +515,19 @@ public static int cuantos() {
 
 
 
-Más sobre métodos
+##Más sobre métodos
 
 Los métodos dinámicos (sobre objetos) se invocan:
 
 variableObjeto.nombreMétodo(parametro1,..,parámetroN)
 
-Ej: miAuto.cambiaConstruccion(1999)
+###Ej: miAuto.cambiaConstruccion(1999)
 
 En el caso de los métodos estáticos:
 
 NombreClase.nombreMétodo(parámetro1,..,parámetroN)
 
-Ej: int i = AutoColeccion.cuantos()
+###Ej: int i = AutoColeccion.cuantos()
 
 En Java existe la clase Math cuya función más importante es
 proveer al leguage de los métodos matemáticos típicos:
@@ -541,7 +541,7 @@ puntero al objeto)
 
 main es un método estático de una clase !!!!!
 
-Clases Abstractas
+##Clases Abstractas
 
 Son clases de las cuales no se pueden crear directamente objetos.
 Están destinadas a ser superclases de otras. Definen un conjunto de
@@ -558,7 +558,7 @@ numero=num; nombre=nom;
 
 public abstract int sueldoBruto(); //implementar en clase derivada
 
-Clases Abstractas (2)
+##Clases Abstractas (2)
 
 Si en la declaración de alguna clase hay al menos un método
 abstracto, toda la clase debe ser declarada como abstracta.
@@ -582,7 +582,7 @@ public int sueldoBruto() {
 
 return HN*VHN+HE*VHE;
 
-Clases Abstractas (3)
+##Clases Abstractas (3)
 
 public class Empleado extends Personal {
 
@@ -612,7 +612,7 @@ public int sueldoBruto() {
 
 return sueldofijo+participacion*1.5;
 
-Clases Abstractas (4)
+##Clases Abstractas (4)
 
 public class ProgramaSueldos {
 
@@ -656,7 +656,7 @@ de ellas se traslade y se vuelva a dibujar, esta es la forma de
 hacerlo!
 
 
-Interfaces
+##Interfaces
 
 Una interfaz es una forma especial de una clase que consiste
 exclusivamente de declaraciones de métodos abstractos y
@@ -680,7 +680,7 @@ public boolean visible();
 etc...
 
 
-Interfaces (2)
+##Interfaces (2)
 
 La interfaz funciona como un protocolo: cualquier clase que
 ocupoe la interfaz debe implementar todos los métodos que la
@@ -721,7 +721,7 @@ etc...
 
 if (origenX+x <= MaxAncho)
 
-Interfaces(3)
+##Interfaces(3)
 
 A estas alturas nos deberíamos estar preguntando por qué no lo
 hicimos con clases abstractas, acaso no es lo mismo ? NO!!!!
@@ -733,7 +733,7 @@ querríamos que los objetos gráficos fueran heredados de otras
 clases (incluso distintas clases para distintos objetos gráficos)
 pero que todos tuvieran la misma interfaz.
 
-Interfaces(4)
+##Interfaces(4)
 
 O sea que las interfaces definitivamente no sirven para
 implementar herencia múltiple ? SI y No:
@@ -753,7 +753,7 @@ public class ComponenteGrafica extends JPanel implements
 ObjetoGráfico:
 
 
-Haciendo más de una cosa a la vez: Threads
+##Haciendo más de una cosa a la vez: Threads
 
 Un thread es una secuencia o flujo de de instrucciones que se
 ejecutan dentro de un programa. Tiene un comienzo y un fin.
@@ -777,7 +777,7 @@ El programa principal puede darles parámetros distintos a cada
 thread. Los thread se pueden programar con la canatidad de
 variables necesarias para su ejecución (no lo heredan TODO)
 
-El método run de la clase Thread
+###El método run de la clase Thread
 
 Los threads son una clase existente. Lo que un thread en
 particular hace cuando se echa a correr se debe escribir en el
@@ -874,8 +874,7 @@ t.stop();
 }
 
 
-Usando threads para atender clientes de un
-Servidor de Sockets
+##Usando threads para atender clientes de un Servidor de Sockets
 
 La forma de implementar servidores que atiendan a varios
 clientes paralelamente a la vez es combinando threads con sockets
@@ -898,7 +897,7 @@ comunes (por ejemplo a un archivo con información sobre
 cuentas corrientes), hay que tener cuidado con los accesos
 concurrentes a estos datos (métodos synchronized).
 
-Ejemplos de programas interesantes
+##Ejemplos de programas interesantes
 
 El programa MultiServer.java es el del servidor que establece el
 ServerSocket y se queda oyendo para ver si viene un cliente. Si llega
@@ -921,7 +920,7 @@ traspasar objetos facilmente por un socket (siempre que estos sean
 serializables)
 
 
-Objetos Remotos en JAVA
+##Objetos Remotos en JAVA
 
 La tecnología RMI (Remote Method Invocation) permite a un
 programa corriendo en una máquina virtual de java (un intérprete)
@@ -945,7 +944,7 @@ objetos distribuidos. Estos mecanismos deben hacer posible: 1)
 localizar objetos remotos, 2) comunicarse con los objetos remotos 3)
 traspasar el código de los objetos remotos (deben ser serializables)
 
-Interfaces, objetos y métodos remotos
+##Interfaces, objetos y métodos remotos
 
 Como en otras aplicaciones, una aplicación distribuida que usa RMI
 está constituida por interfaces y clases. Las interfaces definen los
@@ -967,8 +966,7 @@ skeletons
 3) echar a andar la aplicación
 
 
-Diseñar e implementar las componentes
-de la aplicación
+##Diseñar e implementar las componentes de la aplicación
 
 Definir las interfaces remotas: Una interfaz remota
 especifica los métodos que pueden ser invocados en forma
@@ -1088,8 +1086,7 @@ System.out.println("El numero vale ahora "+N.getNumero();
 
 } catch( Exception e) {}
 
-Compilar los códigos fuentes y generar las
-clases y los llamados “stubs” y skeletons
+###Compilar los códigos fuentes y generar las clases y los llamados “stubs” y skeletons
 
 Una vez implementados las 3 clases hay que
 compilarlas para generar
